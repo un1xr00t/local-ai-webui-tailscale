@@ -2,6 +2,9 @@
 
 ![Self-Hosted Local AI Banner](assets/banner.png)
 
+<img width="1536" height="1024" alt="ea002a39-8d9c-4996-b6a2-1c7b634b62f6" src="https://github.com/user-attachments/assets/4a569cd1-c76d-4b35-8722-c315a7b055bc" />
+
+
 A private local AI setup that runs models on your own Linux machine using **Ollama**, provides a web chat interface through **Open WebUI**, and allows secure remote access through **Tailscale** without exposing the service to the public internet.
 
 This repository documents a practical homelab-style setup for running local models from a phone, laptop, or desktop while keeping the AI stack self-hosted.
